@@ -23,6 +23,12 @@
   <a href="https://www.instagram.com/qnvotech"><img src="https://img.shields.io/badge/Instagram-%40qnvotech-C23E73?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
+<p align="center">
+  <a href="https://www.facebook.com/qnvotech"><img src="https://img.shields.io/badge/Facebook-QNVO_Tech-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+  <a href="https://www.tiktok.com/@qnvotech"><img src="https://img.shields.io/badge/TikTok-%40qnvotech-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+  <a href="https://www.linkedin.com/company/qnvotechnologies/"><img src="https://img.shields.io/badge/LinkedIn-QNVO_Technologies-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="QNVO LinkedIn"/></a>
+</p>
+
 ---
 
 ## About Me
@@ -67,8 +73,8 @@ Web Development Lead with 6+ years of full-stack experience, building web produc
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RanaAbid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1D356D&title_color=F5C542&icon_color=C23E73&text_color=E8EEF9" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RanaAbid&layout=compact&theme=tokyonight&hide_border=true&bg_color=1D356D&title_color=F5C542&text_color=E8EEF9" alt="Top languages" height="165"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RanaAbid&theme=tokyonight" alt="GitHub stats" height="165"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RanaAbid&theme=tokyonight" alt="Top languages" height="165"/>
 </p>
 
 <p align="center">
@@ -86,5 +92,6 @@ Web Development Lead with 6+ years of full-stack experience, building web produc
 - Website: [qnvotech.com](https://qnvotech.com)
 - Free website audit: [qnvotech.com/free-website-audit](https://qnvotech.com/free-website-audit/)
 - Email: info@qnvotech.com
+- QNVO socials: [Facebook](https://www.facebook.com/qnvotech) · [Instagram](https://www.instagram.com/qnvotech) · [YouTube](https://www.youtube.com/@qnvotech) · [TikTok](https://www.tiktok.com/@qnvotech) · [X](https://x.com/qnvotech) · [LinkedIn](https://www.linkedin.com/company/qnvotechnologies/)
 
 <p align="center"><i>Build useful. Ship fast. Measure everything.</i></p>
